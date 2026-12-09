@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e8edf4;
+    padding: 30px 15px;
+}
+
+.cv {
+    width: 100%;
+    max-width: 800px;
+    min-height: 950px;
+    background: rgb(106, 84, 230);
+    padding: 35px;
+    border-radius: 12px;
+    margin: 0 auto;
+}
+
+.header{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    border-bottom: 3px solid #159bb5;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.photo_cv{
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    border: 3px solid rgb(116, 116, 243);
+    margin-left: 30px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.nom {
+    flex: 1 1 220px; 
+}
+.nom h1{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.nom h2{
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+.nom p{
+    margin: 7px 0;
+    font-size: 14px;
+    word-break: break-all;
+}
+
+.nom a{
+    color: rgb(28, 25, 25);
+    text-decoration: none;
+    word-break: break-all;
+}
+.nom a:hover{
+    color: white;
+}
+
+.nom h1,.nom h2,.nom p,.nom a{
+    overflow: anywhere;
+}
+.presentation{
+    font-size: 16px;
+    margin-bottom: 20px;
+    padding: 15px 5px;
+    border-bottom: 2px solid #159bb5;
+}
+
+h3{
+    font-size: 17px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    padding: 12px;
+}
+
+h4{
+    font-size: 14px;
+    margin-bottom: 8px;
+    margin-top: 12px;
+}
+.content{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.gauche{
+    flex: 1 1 220px;
+    flex: 1;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.droite{
+    flex: 1 1 220px;
+    flex: 2;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+ul{
+    padding-left: 20px;
+}
+
+li{
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.item{
+    margin-bottom: 25px;
+}
+
+.item p{
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.c_g{
+    margin-bottom: 25px;
+}
+
+.c_g p{
+    font-size: 14px;
+    margin: 8px 0;
+}
+@media screen and(max-width: 600px){
+    body{
+        padding: 10px;
+    }
+
+    .cv{
+        padding: 20px;
+    }
+
+    .header{
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .photo_cv{
+        width: 120px;
+        height: 120px;
+    }
+
+
+    .presentation{
+        gap: 12px;   
+    }
+
+    .profil, .contact{
+        font-size: 11px;
+    }
+
+    .content{
+        flex-direction: column;
+    }
+
+    h3{
+        font-size: 13px;
+    }
+
+    li, .item p{
+        font-size: 11px;
+    }
+
+    .item h4{
+        font-size: 12px;
+    }
+}
